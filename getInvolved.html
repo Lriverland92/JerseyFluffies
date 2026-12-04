@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Get Involved | The Jersey Fluffies</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="navigation.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <img src="images/logo.png" alt="The Jersey Fluffies">
+        </a>
+
+        <nav aria-label="Primary navigation">
+            <button class="menu-button" type="button" aria-controls="primary-nav" aria-expanded="false" hidden>Menu</button>
+
+            <ul class="nav-list" id="primary-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="adopt.html">Adopt</a></li>
+                <li><a href="getInvolved.html" aria-current="page">Get Involved</a></li>
+                <li><a href="donations.html">Donations</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <h1>Get Involved</h1>
+
+        <section>
+            <h2>Volunteer Application</h2>
+            <p>Join our passionate team of volunteers and make a real difference in the lives of animals in need. We welcome individuals from all backgrounds who share our love for animals.</p>
+
+            <h3>Volunteer Requirements</h3>
+            <p>Please review these requirements before completing your application.</p>
+
+            <h4>Age Requirement</h4>
+            <p>Volunteers must be at least 16 years old. Volunteers aged 16-17 require parental consent and supervision for certain activities.</p>
+
+            <h4>Time Commitment</h4>
+            <p>Minimum commitment of 4 hours per week. Consistent scheduling helps us provide better care for our animals.</p>
+
+            <h4>Orientation &amp; Training</h4>
+            <p>All volunteers must complete an orientation session and general animal-care training before beginning volunteer work.</p>
+
+            <h4>Background Check</h4>
+            <p>A basic background check is required for all volunteers working directly with animals or in administrative roles.</p>
+
+            <h4>Physical Ability</h4>
+            <p>Some roles require physical activity including standing, walking, bending, and lifting up to 25 pounds. We have various roles to accommodate different abilities.</p>
+
+            <h4>Reliability &amp; Commitment</h4>
+            <p>Punctuality and reliability are essential. Please notify us at least 24 hours in advance if you cannot make your scheduled shift.</p>
+        </section>
+
+        <section>
+            <h2>Apply to Volunteer</h2>
+            <p>Fields marked * are required.</p>
+
+            <form action="about:blank" method="post">
+                <fieldset>
+                    <legend>Contact Information</legend>
+
+                    <div class="field">
+                        <label for="full-name">Full name *</label>
+                        <input type="text" id="full-name"
+                            name="full_name" autocomplete="name" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="email">Email address *</label>
+                        <p class="help" id="email-help">
+                            Example: alex@example.com
+                        </p>
+                        <input type="email" id="email"
+                            name="email" autocomplete="email"
+                            aria-describedby="email-help" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="phone">Phone number (optional)</label>
+                        <input type="tel" id="phone"
+                            name="phone" autocomplete="tel">
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Volunteer Information</legend>
+
+                    <div class="field">
+                        <label for="availability">Availability *</label>
+                        <p id="availability-help">
+                            Enter the days and times you are available.
+                        </p>
+                        <textarea id="availability"
+                            name="availability" rows="4"
+                            aria-describedby="availability-help"
+                            required></textarea>
+                    </div>
+
+                    <div class="field">
+                        <label for="experience">Previous experience (optional)</label>
+                        <textarea id="experience"
+                            name="experience" rows="4"></textarea>
+                    </div>
+                </fieldset>
+
+                <button type="submit">Submit Application</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Jersey Fluffies</p>
+    </footer>
+</body>
+</html>
