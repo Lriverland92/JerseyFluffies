@@ -168,12 +168,6 @@ section {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  html {
-      scroll-behavior: auto;
-  }
-}
-
 h1, h2, h3 {
   font-family: Georgia, serif;
 }
@@ -194,6 +188,7 @@ h1, h2, h3 {
   background: var(--surface);
   border-radius: 1rem;
   text-align: center;
+  position: relative;
 }
 
 .animal-gallery img {
@@ -273,6 +268,7 @@ form button,
   font-weight: bold;
   cursor: pointer;
   width: fit-content;
+  transition: background-color 200ms ease, color 200ms ease;
 }
 
 form button:hover,
@@ -285,4 +281,25 @@ form :focus-visible,
 .donate-button:focus-visible {
   outline: 3px solid var(--ink);
   outline-offset: 3px;
+}
+.adoption-status {
+  position: absolute;
+  top: .75rem;
+  right: .75rem;
+  z-index: 1;
+  background: var(--brand);
+  color: var(--paper);
+  padding: .35rem .75rem;
+  border-radius: .5rem;
+  font-size: .85rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  form button,
+  .donate-button {
+    transition: none;
+  }
 }
