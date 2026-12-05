@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>GIT 337 Capstone Evidence</title><link rel="stylesheet" href="evidence.css">
+    </head>
+    <body>
+        <header>
+            <h1>GIT 337 Final Capstone Evidence</h1>
+            <p>Replace every bracketed prompt. Keep this concise and export it as one PDF for Canvas.</p>
+        </header>
+        <main>
+            <section>
+                <h2>1. Project and URLs</h2>
+                <dl>
+                    <dt>Project, audience, and purpose</dt>
+                    <dd>The Jersey Fluffies is an animal shelter in New Jersey whose mission is to help animals in need. The audience of this website is New Jersey residents interested in adopting, volunteering and donating.</dd>
+                    <dt>Priority tasks</dt>
+                    <dd>Adopt animals, apply to volunteer, and donate.</dd>
+                    <dt>Pages</dt>
+                    <dd>Home, Adopt, Get Involved, Donations.</dd>
+                    <dt>Repository</dt>
+                    <dd><a href="https://github.com/Lriverland92/JerseyFluffies">Repository</a></dd>
+                    <dt>Published site</dt>
+                    <dd><a href="https://lriverland92.github.io/JerseyFluffies/">The Jersey Fluffies</a></dd>
+                </dl>
+            </section>
+            <section>
+                <h2>2. Concise Requirement Map</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Requirement</th>
+                            <th>Location</th>
+                            <th>Purpose</th>
+                            <th>Reuse decision</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Navigation</td>
+                            <td>All pages</td>
+                            <td>Navigation between pages</td>
+                            <td>Adapt</td>
+                        </tr>
+                        <tr>
+                            <td>Semantic structure</td>
+                            <td>All pages</td>
+                            <td>Organize content</td>
+                            <td>Adapt</td>
+                        </tr>
+                        <tr>
+                            <td>Design system</td>
+                            <td>styles.css</td>
+                            <td>Consistent colors and fonts</td>
+                            <td>Refactor</td>
+                        </tr>
+                        <tr>
+                            <td>Figure</td>
+                            <td>Home</td>
+                            <td>Display animal pictures with captions</td>
+                            <td>Adapt</td>
+                        </tr>
+                        <tr>
+                            <td>Table</td>
+                            <td>Adopt</td>
+                            <td>Display adoption fees</td>
+                            <td>Adapt</td>
+                        </tr>
+                        <tr>
+                            <td>Form</td>
+                            <td>Get Involved</td>
+                            <td>Volunteer application</td>
+                            <td>Adapt</td>
+                        </tr>
+                        <tr>
+                            <td>SVG Logo</td>
+                            <td>Header (planned)</td>
+                            <td>Display shelter logo</td>
+                            <td>New</td>
+                        </tr>
+                        <tr>
+                            <td>Positioning and layering</td>
+                            <td>Gallery</td>
+                            <td>Display adoption status</td>
+                            <td>Adapt</td>
+                        </tr>
+                        <tr>
+                            <td>Shape</td>
+                            <td>Home</td>
+                            <td>Images format</td>
+                            <td>Adapt</td>
+                        </tr>
+                        <tr>
+                            <td>Effect and motion</td>
+                            <td>Buttons and navigation</td>
+                            <td>Provide visual feedback</td>
+                            <td>Adapt</td>
+                        </tr>
+                        <tr>
+                            <td>Testing</td>
+                            <td>All pages</td>
+                            <td>Verify website functionality and accessibility</td>
+                            <td>Adapt</td>
+                        </tr>
+                        <tr>
+                            <td>Documentation</td>
+                            <td>capstone-evidence.html</td>
+                            <td>Record tests and findings</td>
+                            <td>New</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            <section>
+                <h2>3. Focused Release Check</h2>
+                <ul>
+                    <li>HTML and CSS validation: All passed.</li>
+                    <li>Published links and assets: All links and images work correctly.</li>
+                    <li>320 CSS pixels and 200% zoom: All pages display correctly.</li>
+                    <li>Keyboard and visible focus: Navigation and visible focus work correctly.</li>
+                    <li>Form labels, constraints, errors, and recovery: Required fields and invalid email addresses display validation messages. After correcting the email, the completed form opens a blank page.</li>
+                    <li>Reduced motion and JavaScript unavailable: Buttons remained functional with reduced motion enabled. All navigation links remained clickable with JavaScript disabled.</li>
+                    <li>Two current browsers: Passed (tested in Chrome and Safari).</li>
+                </ul>
+            </section>
+            <section>
+                <h2>4. Three Findings and Repairs</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Finding and condition</th>
+                            <th>Impact</th>
+                            <th>Repair</th>
+                            <th>Exact retest and result</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>404 error when publishing the website on GitHub.</td>
+                            <td>The website was unavailable.</td>
+                            <td>I deleted the repository, moved the project to a different directory, deleted the hidden Git files, and republished it.</td>
+                            <td>I opened the published URL again, and the website loaded successfully.</td>
+                        </tr>
+                        <tr>
+                            <td>One pet picture was not being displayed.</td>
+                            <td>The link to the image was broken.</td>
+                            <td>I changed the image file extension to .jpg and corrected the directory path.</td>
+                            <td>After fixing the name, I reloaded the website and the image was visible.</td>
+                        </tr>
+                        <tr>
+                            <td>Two webpages were empty.</td>
+                            <td>Users could not access the content on the Get Involved and Donations pages.</td>
+                            <td>I checked whether I had saved the files. After saving them, I pushed the updated files to GitHub.</td>
+                            <td>I opened both pages and checked if the content was displayed correctly.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            <section>
+                <h2>5. Screenshots</h2>
+                <figure>
+                    <img src="Website.png" alt="Desktop website layout" style="width:100%;">
+                    <figcaption>Screenshot 1. Desktop layout showing navigation, and pictures.</figcaption>
+                </figure>
+                <figure>
+                    <img src="320.png" alt="Responsive navigation at 320 CSS pixels" style="width:100%;">
+                    <figcaption>Screenshot 2. Responsive navigation and visible keyboard focus at 320 CSS pixels.</figcaption>
+                </figure>
+                <figure>
+                    <img src="200.png" alt="Animal gallery at 200 percent zoom" style="width:100%;">
+                    <figcaption>Screenshot 3. Website at 200% zoom.</figcaption>
+                </figure>
+            </section>
+            <section>
+                <h2>6. Sources, Assets, and AI</h2>
+                <p><strong>MDN/official sources:</strong></p>
+                <ul>
+                    <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Testing">Testing</a></li>
+                    <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Publishing_your_website">Publishing your website</a></li>
+                    <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Organizing">Organizing CSS</a></li>
+                    <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_documents">Structuring documents</a></li>
+                    <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/%40media/prefers-reduced-motion">Prefers reduced motion</a></li>
+                </ul>
+                <p><strong>Assets and licenses:</strong> Images were downloaded from <a href="https://www.pexels.com/">Pexels</a>. License for the pictures can be found here: <a href="https://www.pexels.com/license/">Pexels License</a>.</p>
+                <p><strong>AI disclosure:</strong> Chatgpt was used to identify and debug the 404 error and the format of the image that was not being displayed. Logo was made with Illustrator but I asked chatgpt to add the text and save it as a SVG. Chatgpt was also used to fix indentation. I selected the website's purpose, content, color palette, and design. I also tested the website validation and functionality.</p>
+            </section>
+        </main>
+    </body>
+</html>
+
